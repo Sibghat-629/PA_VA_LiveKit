@@ -1,0 +1,2 @@
+Agent: self, instructions, id, chat_ctx, tools, turn_detection, stt, vad, llm, tts, mcp_servers, allow_interruptions, min_consecutive_speech_delay, use_tts_aligned_transcript, min_endpointing_delay, max_endpointing_delay
+LLM.chat: chat_ctx, tools, conn_options, parallel_tool_calls, tool_choice, response_format, extra_kwargs
